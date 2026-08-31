@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "In Search of Lost Adventure Novels — code and data"
+authors:
+  - family-names: "Barré"
+    given-names: "Jean"
+    affiliation: "Lattice (CNRS / ENS-PSL / Université Sorbonne Nouvelle)"
+    # orcid: "https://orcid.org/____-____-____-____"   # TODO
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "In Search of Lost Adventure Novels: Supervised Genre Retrieval and Corpus Refinement in Gallica"
+  authors:
+    - family-names: "Barré"
+      given-names: "Jean"
+  collection-title: "Proceedings of the 6th International Conference on Natural Language Processing for the Digital Humanities (NLP4DH)"
+  publisher:
+    name: "Association for Computational Linguistics"
+  location:
+    name: "San Diego, CA, USA"
+  year: 2026
+  # url: "https://aclanthology.org/2026.nlp4dh-1.XX/"   # TODO once online
+  # doi: "10.XXXXX/..."                                  # TODO
